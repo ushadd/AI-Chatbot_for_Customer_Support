@@ -1,0 +1,29 @@
+{
+  "greeting": [
+    "Hello! How can I assist you today?",
+    "Hi there, what can I do for you?",
+    "Hey! Need help with something?"
+  ],
+  "goodbye": [
+    "Goodbye! Have a great day.",
+    "See you soon!",
+    "Bye!"
+  ],
+  "thanks": [
+    "You're welcome!",
+    "Happy to help!",
+    "Anytime!"
+  ],
+  "hours": [
+    "We’re open 24/7 online!",
+    "Our support team is available all day, every day."
+  ],
+  "payments": [
+    "We accept Visa, MasterCard, and PayPal.",
+    "You can pay via credit card or PayPal."
+  ],
+  "delivery": [
+    "Please share your order ID for tracking.",
+    "You can track your order from the ‘My Orders’ section."
+  ]
+}

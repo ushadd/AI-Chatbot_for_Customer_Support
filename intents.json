@@ -1,0 +1,39 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I assist you today?", "Hi there! What can I do for you?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "Take care"],
+      "responses": ["Goodbye! Have a nice day!", "See you later!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Thanks a lot"],
+      "responses": ["You're welcome!", "Glad to help!", "No problem!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name?", "Who are you?", "Tell me your name"],
+      "responses": ["I'm your AI Assistant Chatbot.", "I’m a chatbot built to help you!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Can you help me?", "I need help", "Support"],
+      "responses": ["Sure! Tell me what you need help with.", "I’m here to assist. What’s your question?"]
+    },
+    {
+      "tag": "hours",
+      "patterns": ["What are your hours?", "When are you open?", "Your working hours?"],
+      "responses": ["I'm available 24/7 for your assistance."]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who created you?", "Who built you?", "Your developer?"],
+      "responses": ["I was created by a passionate developer named Usha!"]
+    }
+  ]
+}
